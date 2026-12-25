@@ -7,6 +7,7 @@
 		addCloudinaryUrlTransformation,
 		instantiateObject,
 		jdgNavItem,
+		jdgSharedStrings,
 		jdgWebsiteRepoName,
 		repoName
 	} from 'jdg-ui-svelte';
@@ -117,6 +118,7 @@
 		{disclaimer}
 		alignItems="center"
 		showDevToolsButton={true}
+		copyright={jdgSharedStrings.jdgPersonName}
 	>
 		<SocialMedia />
 	</JDGFooter>
