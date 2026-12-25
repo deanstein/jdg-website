@@ -37,7 +37,7 @@ export const pageMeta = {
 	hst: {
 		flood_middle_school: {
 			title: 'Flood Middle School',
-			description: 'Uncovering history beneath a layer of brick',
+			description: 'Uncovering history beneath layers of brick',
 			url: '/architectural-history/flood-middle-school'
 		}
 	}
