@@ -4,7 +4,9 @@ export const sharedStyles = {
 
 export const sharedUrls = {
 	websiteIconSrc:
-		'https://res.cloudinary.com/jdg-main/image/upload/v1720834639/jdg-website/jdg-logo.jpg'
+		'https://res.cloudinary.com/jdg-main/image/upload/v1798242017/jdg-website/G3D-logo.png',
+	websiteIconSrcDark:
+		'https://res.cloudinary.com/jdg-main/image/upload/v1798242017/jdg-website/G3D-logo-dark.png'
 };
 
 export const pageMeta = {

@@ -95,15 +95,15 @@
 <JDGAppContainer
 	{imageMetaRegistry}
 	appLoadingIconSrc={addCloudinaryUrlTransformation(sharedUrls.websiteIconSrc)}
+	appLoadingIconSrcDark={addCloudinaryUrlTransformation(sharedUrls.websiteIconSrcDark)}
 	showHeaderStripes={false}
 	invertLoadingIconInDarkMode={false}
 >
 	<JDGHeader
 		logoSupertitle={'THE WORK OF'}
 		logoTitle={'JOSHUA DEAN GOLDSTEIN'}
-		logoSrc={addCloudinaryUrlTransformation(
-			'https://res.cloudinary.com/jdg-main/image/upload/v1720834639/jdg-website/jdg-logo.jpg'
-		)}
+		logoSrc={addCloudinaryUrlTransformation(sharedUrls.websiteIconSrc)}
+		logoSrcDark={addCloudinaryUrlTransformation(sharedUrls.websiteIconSrcDark)}
 		invertLogoInDarkMode={false}
 		{navItems}
 	/>
