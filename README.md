@@ -1,6 +1,19 @@
 # JDG Website
 A website for J. Dean Goldstein's creative works.
 
+# Hosting
+
+This site is hosted on GitHub Pages from this repo. Deploys run from `main`.
+
+## Domains
+
+Canonical URL: [https://www.goldstein3d.com](https://www.goldstein3d.com)
+
+- `goldstein3d.com` is registered at Network Solutions. DNS points the domain at GitHub Pages, and GitHub redirects the bare domain to `www`.
+- `jdeangoldstein.com` is also registered at Network Solutions, but DNS is on Cloudflare. Cloudflare redirects it to the canonical URL and keeps the original path.
+
+GitHub Pages can use only one custom domain, so extra domains are redirected rather than attached to this repo.
+
 # Developing
 
 ### First time install
