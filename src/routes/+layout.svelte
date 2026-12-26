@@ -100,8 +100,8 @@
 	invertLoadingIconInDarkMode={false}
 >
 	<JDGHeader
-		logoSupertitle={'THE WORK OF'}
-		logoTitle={'JOSHUA DEAN GOLDSTEIN'}
+		logoSupertitle={'THE 3D WORK OF'}
+		logoTitle={'JOSH GOLDSTEIN'}
 		logoSrc={addCloudinaryUrlTransformation(sharedUrls.websiteIconSrc)}
 		logoSrcDark={addCloudinaryUrlTransformation(sharedUrls.websiteIconSrcDark)}
 		invertLogoInDarkMode={false}
